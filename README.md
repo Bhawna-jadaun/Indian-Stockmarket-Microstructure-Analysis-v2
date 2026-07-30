@@ -185,7 +185,7 @@ This repository is accompanied by three additional documents (provided alongside
 
 ## 👤 Author
 
-*(Your name here)* — Data Science / ML Internship Capstone Project
+*(Bhawna Jadaun)* — Data Science / ML Internship Capstone Project
 
 ## 📄 License
 
